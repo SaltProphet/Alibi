@@ -14,6 +14,7 @@ export const NAV=[
  ['voices','Voices',Users],
  ['generate','Generate',Sparkles],
  ['edit','Record & Edit',AudioWaveform],
+ ['pitch','Voice Analysis',AudioWaveform],
  ['transcribe','Transcribe',Captions],
  ['arrange','Arrange',Rows3],
  ['video','Video',Film],
